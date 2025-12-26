@@ -1,0 +1,32 @@
+# Node / Frontend
+node_modules/
+frontend/dist/
+.vite/
+
+# Python / Backend
+__pycache__/
+*.pyc
+venv/
+.env
+*.sqlite
+
+# Downloaded models cache - บรรทัดนี้สำคัญที่สุด
+models/
+
+# Data files (PDFs, documents for embedding)
+data/
+*.sql
+
+# Docker
+*.log
+*.pid
+*.sock
+*.db
+docker-volumes/
+ollama/
+
+# VSCode - keep settings.json for consistent linting
+
+# OS
+.DS_Store
+Thumbs.db
